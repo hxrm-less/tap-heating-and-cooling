@@ -1,0 +1,47 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "b2/imgs/tap-heating-and-cooling/1.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Outdoor air conditioner condenser on a pad beside a gray house, with insulated lines running to the wall",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "b2/imgs/tap-heating-and-cooling/0.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Gauges and colored hoses connected to an outdoor AC unit next to a wooden fence",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "b2/imgs/tap-heating-and-cooling/3.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Furnace with white PVC pipes and sheet-metal ductwork in a basement",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "b2/imgs/tap-heating-and-cooling/7.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Outdoor mini-split unit mounted on brackets above a red metal roof edge, with coiled line set",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-4.webp",
+    "source_file": "b2/imgs/tap-heating-and-cooling/6.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Ceiling cassette air unit mounted between wood beams in a room with plank walls",
+    "by_owner": null,
+    "author": ""
+  }
+]
